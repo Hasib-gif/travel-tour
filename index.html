@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL-TOUR</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Menu Section Start -->
+
+
+  
+  <nav class="bg-[#fc9f49] w-full  text-white ">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center ">
+      
+    
+      <div class="flex items-center space-x-2">
+        <img src="img/travel-tour-logo.jpg" alt="Logo" class="w-12 h-12 rounded-full">
+        <div>
+          <h1 class="font-bold text-lg">TRAVEL TOUR</h1>
+          <p class="text-sm text-gray-300 -mt-1">Where the journey begins!</p>
+        </div>
+      </div>
+
+    
+      <div class="hidden md:flex items-center space-x-6">
+        <a href="#" class="">Home</a>
+        <button class="bg-orange-500 hover:bg-orange-600 px-4 py-2 rounded-md font-bold text-white">
+          Login
+        </button>
+      </div>
+
+      
+      <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    
+    <div id="mobile-menu" class="hidden md:hidden px-4 pb-3">
+      <a href="#" class="block py-2 hover:text-gray-300">Home</a>
+      <button class="bg-orange-500 hover:bg-orange-600 w-full py-2 rounded-lg font-semibold text-white">
+        Login
+      </button>
+    </div>
+  </nav>
+
+ <!-- Menu Section ENd -->
+
+
+  <!-- Hero Section  Start-->
+<section
+  class="relative bg-cover bg-center bg-no-repeat h-[90vh] sm:h-[70vh] md:h-[90vh] bg-[url(img/tra.jpg)] bg-fixed ";>
+  <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 sm:px-8">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-snug text-white">
+      EXPLORE THE  <span class="text-orange-500">WORLD</span> NOW
+    </h1>
+
+    <p class="text-gray-200 max-w-xl text-sm sm:text-base md:text-lg mt-3">
+      Discover amzaing places at exclusive deals.
+      Eat, Shop, Visit interesting places around the world.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 mt-6">
+      <button
+        class="bg-[#ff9532] hover:bg-[#e4740cf3] px-5 py-2 rounded-md font-semibold text-white"
+      >
+        GET IN TOUCH
+      </button>
+      <button
+        class="bg-gray-100 hover:bg-gray-200 px-5 py-2 rounded-md font-semibold text-black"
+      >
+        READ MORE
+      </button>
+     </div>
+
+
+      <div class=" lg:w-[600px]   bg-gray-200 mt-11  flex justify-between items-center text-left  rounded sm:w-[400px] smn:p-2">
+       <div>
+      <div class="btn1 text-black py-4 px-2 border rounded border-gray-500 lg:w-[150px]  font-semibold sm:w-[100px]  ">
+        <p>Where To </p>
+        
+      </div>
+       </div>
+
+       <div>
+        <div class="btn1 text-black py-4 px-2 border rounded border-gray-500 lg:w-[140px] flex items-center justify-between h-auto font-semibold  sm:w-[100px]"><p>When</p> 
+          <i class="fa-solid fa-angle-down "></i>
+        </div>
+       </div>
+
+       <div>
+        <div class="btn1 text-black py-4 px-2 border rounded border-gray-500 lg:w-[140px] flex items-center justify-between h-auto font-semibold  sm:w-[100px]"><p>Travel Type</p> 
+          <i class="fa-solid fa-angle-down "></i>
+        </div>
+       </div>
+
+      
+
+       <div>
+        <div class="btn1 text-white font-semibold py-4 px-2 text-center border-none rounded-md border-gray-500 w-[150px]  bg-orange-500 p-6">Search</div>
+      </div>
+
+    </div>
+    </div>
+  </div>
+</section>  
+
+
+<!-- Hero Section End -->
+
+  <!-- Destination Section  Start-->
+
+
+  <section class="max-w-7xl mx-auto px-6 py-16">
+
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-3xl font-semibold text-gray-800">
+        POPULAR  <span class="text-[#ff9532]">DESTINATION</span>
+      </h2>
+      <p class="text-gray-500 mt-2">CHOOSE YOUR PLACE</p>
+    </div>
+
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      
+      <div class="relative group overflow-hidden rounded-lg shadow-lg">
+        <img src="img/western europe.jpg" 
+             class="w-full h-60 object-cover group-hover:scale-110 ease-in  duration-500">
+        <div class="absolute inset-0   flex flex-col justify-center items-center p-4 hover:scale-120 ease-in duration-500 text-white">
+          <h3 class="text-lg font-bold">WESTERN EUROPE</h3>
+          <p class="text-1xl text-orange-600 font-bold mt-2">From $1500</p>
+        </div>
+      </div>
+
+      
+      <div class="relative group overflow-hidden rounded-lg shadow-lg">
+        <img src="img/south africa.jpg" 
+             class="w-full h-60 object-cover group-hover:scale-110 ease-in duration-500">
+        <div class="absolute inset-0   flex flex-col justify-center items-center hover:scale-120 ease-in duration-500 p-4 text-white">
+          <h3 class="text-lg font-bold">SOUTH AFRICA</h3>
+          <p class="text-1xl text-orange-600 font-bold  mt-2">From $1000</p>
+        </div>
+      </div>
+
+  
+      <div class="relative group overflow-hidden rounded-lg shadow-lg">
+        <img src="img/cat-asia.jpg" 
+             class="w-full h-60 object-cover group-hover:scale-110 ease-in duration-500">
+        <div class="absolute inset-0  flex flex-col justify-center items-center hover:scale-120 ease-in duration-500 p-4 text-white">
+          <h3 class="text-lg font-bold">ASIA</h3>
+          <p class="text-1xl text-orange-600 font-bold  mt-2">From $900</p>
+        </div>
+      </div>
+
+      
+      <div class="relative group overflow-hidden rounded-lg shadow-lg">
+     <img src="img/paris.jpg" 
+             class="w-full h-60 object-cover group-hover:scale-110 ease-in duration-500">
+        <div class="absolute inset-0 flex flex-col justify-center items-center hover:scale-120 ease-in duration-500 p-4 text-white">
+          <h3 class="text-lg font-bold">PARIS</h3>
+          <p class="text-1xl text-orange-600 font-bold mt-2">From $1300</p>
+        </div>
+      </div>
+
+  
+      <div class="relative group overflow-hidden rounded-lg shadow-lg">
+        <img src="img/america.jpg" 
+             class="w-full h-60 object-cover group-hover:scale-110 ease-in duration-500">
+        <div class="absolute inset-0 flex flex-col justify-center items-center hover:scale-120 ease-in duration-500 p-4 text-white">
+          <h3 class="text-lg font-bold">AMERICA</h3>
+          <p class="text-1xl text-orange-600 font-bold  mt-2">From $3000</p>
+        </div>
+      </div>
+
+    
+      <div class="relative group overflow-hidden rounded-lg shadow-lg">
+        <img src="img/austria.jpg" 
+             class="w-full h-60 object-cover group-hover:scale-110 ease-in duration-500">
+        <div class="absolute inset-0   flex flex-col justify-center items-center hover:scale-120 ease-in duration-500 p-4 text-white">
+          <h3 class="text-lg font-bold">AUSTRIA</h3>
+          <p class="text-1xl text-orange-600 font-bold mt-2">From $1400</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- Destination Section  End-->
+
+
+ 
+
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+ 
+      <div class="text-center mb-10">
+        <h2 class="text-sm uppercase tracking-widest text-gray-500">OUR</h2>
+        <h1 class="text-3xl sm:text-4xl font-semibold">
+          <span class="text-orange-500">TRAVELING</span> <span class="text-gray-600">SPECIAL GUIDE</span>
+        </h1>
+      </div>
+
+  
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+        <div class="border rounded-lg bg-gray-200 border-orange-400  p-8 text-center shadow-md ">
+          <div class="w-20 h-20 mx-auto rounded-full bg-orange-500 flex items-center justify-center mb-6">
+            <i class="fa-regular fa-gem text-white text-[30px]"></i>
+          
+           
+          </div>
+          <h3 class="text-[20px] font-medium text-gray-800 mb-2">Special Activities</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
+            An author bio box is a great way to offer additional context to your visitors and present a more personal image of...
+          </p>
+        </div>
+
+        
+        <div class="border rounded-lg p-8 bg-gray-200  border-orange-400 text-center shadow-md ">
+          <div class="w-20 h-20 mx-auto rounded-full bg-orange-500 flex items-center justify-center mb-6">
+            <i class="fa-solid fa-pencil text-white text-[30px]"></i>
+          
+          
+          </div>
+           <h3 class="text-[20px] font-medium text-gray-800 mb-2">Your Private Guide</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
+            An author bio box is a great way to offer additional context to your visitors and present a more personal image of...
+          </p>
+          
+        </div>
+
+    
+        <div class="border rounded-lg  bg-gray-200 border-orange-400 p-8 text-center shadow-md">
+          <div class="w-20 h-20 mx-auto rounded-full bg-orange-500 flex items-center justify-center mb-6">
+            <i class="fa-regular fa-star text-white text-[30px]"></i>
+          </div>
+         <h3 class="text-[20px] font-medium text-gray-800 mb-2">Travel Arrangement</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
+            An author bio box is a great way to offer additional context to your visitors and present a more personal image of...
+          </p>
+        </div>
+
+        
+        <div class="border border-orange-400 bg-gray-200 rounded-lg p-8 text-center shadow-md">
+          <div class="w-20 h-20 mx-auto rounded-full bg-orange-500 flex items-center justify-center mb-6">
+
+            <i class="fa-solid fa-location-dot text-white text-[30px]"></i>
+            
+          </div>
+          <h3 class="text-[20px] font-medium text-gray-800 mb-2">Location Manager</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
+            An author bio box is a great way to offer additional context to your visitors and present a more personal image of...
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!--Travelling Section  End-->
+
+  <!-- Traveler Section -->
+
+
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      
+      <div class="text-center mb-10">
+        <h2 class="text-gray-500 uppercase tracking-wider text-3xl">BEST <span class="text-orange-500 font-semibold">TRAVELER'S</span> SHARED PHOTOS</h2>
+        <p class="text-gray-400 text-sm mt-2 uppercase tracking-widest">All on one touch</p>
+      </div>
+
+    
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  
+        <div class="lg:col-span-2 relative overflow-hidden rounded-xl group">
+          <img src="img/shutterstock_134373716-400x285.jpg" 
+               alt="United State" 
+               class="w-full h-80 object-cover rounded-xl ease-linear duration-500 group-hover:scale-110" />
+          <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 via-black/40 to-transparent rounded-b-xl">
+            <h3 class="text-white text-lg font-semibold">ASIA</h3>
+            <p class="text-gray-300 text-sm">81 Cities</p>
+          </div>
+        </div>
+
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:col-span-1">
+        
+          <div class="relative overflow-hidden rounded-xl group">
+            <img src="img/shutterstock_154497503-700x500.jpg" alt="United State" 
+                 class="w-full h-40 object-cover ease-linear duration-500 group-hover:scale-110" />
+            <div class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/70 via-black/40 to-transparent rounded-b-xl">
+              <h3 class="text-white font-semibold">AMERICA</h3>
+              <p class="text-gray-300 text-xs">81 Cities</p>
+            </div>
+          </div>
+
+        
+          <div class="relative overflow-hidden rounded-xl group">
+            <img src="img/rio-de-janeiro-olympics-2016-niteroi-brazil-161212-400x285.jpeg" 
+                 alt="United Kingdom" 
+                 class="w-full h-40 object-cover ease-linear duration-500 group-hover:scale-110" />
+            <div class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/70 via-black/40 to-transparent rounded-b-xl">
+              <h3 class="text-white font-semibold">AUSTRIA</h3>
+              <p class="text-gray-300 text-xs">81 Cities</p>
+            </div>
+          </div>
+
+      
+          <div class="relative overflow-hidden rounded-xl group">
+            <img src="img/shutterstock_647526577-700x500.jpg" 
+                 alt="Germany" 
+                 class="w-full h-40 object-cover ease-linear duration-500 group-hover:scale-110" />
+            <div class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/70 via-black/40 to-transparent rounded-b-xl">
+              <h3 class="text-white font-semibold">Germany</h3>
+              <p class="text-gray-300 text-xs">81 Cities</p>
+            </div>
+          </div>
+
+        
+          <div class="relative overflow-hidden rounded-xl group ">
+            <img src="img/shutterstock_758979559-400x285.jpg" 
+                 alt="Japan" 
+                 class="w-full h-40 object-cover ease-linear duration-500 group-hover:scale-110" />
+            <div class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/70 via-black/40 to-transparent rounded-b-xl">
+              <h3 class="text-white font-semibold">Japan</h3>
+              <p class="text-gray-300 text-xs">81 Cities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Traveler Section End -->
+
+
+  <!--  Footer Section start -->
+  <footer class="bg-[#cf8619] text-gray-100 pt-14 pb-6">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+      
+
+      <div>
+        
+        <div class=" gap-2 mb-5">
+          <h1 class="text-[40px] font-bold">Travel beyond your imagination, with our Travel Agency!</h1>
+        </div>
+        
+        <a href="#" class="inline-block bg-orange-500 hover:bg-orange-600 text-white font-medium px-5 py-2 rounded-md text-sm transition">
+          BOOK NOW
+        </a>
+      </div>
+
+    
+      <div class="ml-16">
+        <h3 class="text-lg font-semibold text-white mb-4">Services</h3>
+        <ul class="space-y-2 text-sm">
+          <li class="flex items-center gap-2 hover:text-orange-400 transition">
+            <span class="text-orange-500"></span> About Us
+          </li>
+          
+          <li class="flex items-center gap-2 ">
+            <span class="text-orange-500"></span> Our Services
+          </li>
+          
+          <li class="flex items-center gap-2 ">
+            <span class="text-orange-500"></span> Our Packages
+          </li>
+          <li class="flex items-center gap-2 ">
+            <span class="text-orange-500"></span> FAQ
+          </li>
+          <li class="flex items-center gap-2  ">
+            <span class="text-orange-500"></span> Schedule
+          </li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Contact Us</h3>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-3">
+            <span class="text-white text-lg">
+              <i class="fa-solid fa-location-dot"></i></span>
+            1080 Brickell Ave Miami - Florida, U.S. of America
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-white text-lg">
+              <i class="fa-solid fa-phone"></i>
+            </span> +00123456789
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-white text-lg">
+              <i class="fa-solid fa-envelope"></i>
+            </span> Traveltour2025@gmail.com
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-gray-700 mt-10 pt-5 flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto px-6 text-sm text-gray-200">
+      <p>Travel Tour © 2025</p>
+
+      
+      <div class="flex gap-4 mt-3 md:mt-0">
+        <a href="#" class=" text-[30px]"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class=" text-[30px]"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class=" text-[30px]"><i class="fa-brands fa-instagram"></i></a>
+        
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
